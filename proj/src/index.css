@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-slate-100 bg-neutral-950;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-800 rounded-full hover:bg-zinc-700;
+  }
+}
+
+/* Base custom classes & animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseBorder {
+  0%, 100% {
+    border-color: rgba(99, 102, 241, 0.2);
+  }
+  50% {
+    border-color: rgba(99, 102, 241, 0.6);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+/* Geometric Balance Core Themes (Permanently Dark) */
+.glass-panel {
+  @apply bg-zinc-900 border border-zinc-800 shadow-sm;
+}
+
+.geom-sidebar {
+  @apply bg-zinc-950 border-r border-zinc-800/80 transition-transform md:translate-x-0;
+}
+
+.geom-nav-active {
+  @apply w-full flex items-center justify-between px-3.5 py-2.5 bg-indigo-950/40 text-indigo-400 rounded-lg font-semibold border border-indigo-900/30 transition-all cursor-pointer;
+}
+
+.geom-nav-inactive {
+  @apply w-full flex items-center justify-between px-3.5 py-2.5 text-zinc-400 hover:bg-zinc-900 hover:text-white rounded-lg transition-all cursor-pointer;
+}
+
+.geom-card {
+  @apply bg-zinc-900 border border-zinc-800 shadow-sm rounded-xl p-5 transition-all;
+}
+
+.geom-header {
+  @apply h-16 bg-zinc-900 border-b border-zinc-800 px-6 flex items-center justify-between;
+}
+
+.geom-hero {
+  @apply bg-indigo-600 rounded-2xl p-8 text-white relative overflow-hidden shadow-lg shadow-indigo-950/10;
+}
+
+.auth-gradient {
+  background: radial-gradient(circle at top left, rgba(99,102,241,0.1) 0%, transparent 40%),
+              radial-gradient(circle at bottom right, rgba(168,85,247,0.08) 0%, transparent 40%),
+              #09090b;
+}

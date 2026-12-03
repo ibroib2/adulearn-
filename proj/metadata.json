@@ -1,0 +1,8 @@
+{
+  "name": "Remix: AduLearn Student LMS",
+  "description": "A comprehensive, responsive Student Learning Management System featuring landing pages, secure email OTP authentication, student progress dashboards, courses, offline videos \u0026 materials bookable by students, messages, profiles, dark mode, and a rich admin workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

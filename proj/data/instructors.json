@@ -1,0 +1,19 @@
+[
+  {
+    "id": "inst-ibrahim",
+    "name": "Ibrahim Mohammed",
+    "email": "ibrahim7mohammdd@gmail.com",
+    "roleTitle": "Super Admin",
+    "avatar": "",
+    "fee": 0,
+    "telebirrAccount": "",
+    "telebirrAccountName": "",
+    "cbeAccount": "",
+    "cbeAccountName": "",
+    "coursesAddedCount": 0,
+    "coursesList": [],
+    "bio": "",
+    "isSuperAdmin": true,
+    "isPayableCourseAdder": false
+  }
+]
